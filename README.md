@@ -8,10 +8,10 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Bernardo Duarte Medeiros de Paula
+- Matricula: 901857
+- Proposta de projeto escolhida: Pessoas e Produções (Artistas e Álbuns)
+- Breve descrição sobre seu projeto: Este site terá como objetivo apresentar ao visitante tudo sobre o mundo da música, mostrando, por exemplo, os artistas mais ouvidos do momento, álbuns com destaque e tudo que envolva o ambiente musical.
 
 
 ## Print do(s) wireframe(s) criado
